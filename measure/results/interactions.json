@@ -1,0 +1,218 @@
+{
+  "initial": {
+    "searchFirstKey": 256,
+    "searchNextKeys": 216,
+    "select": 312,
+    "flag": 296,
+    "threshold": 288,
+    "sort": 976,
+    "idleMsPerSecond": 309.1,
+    "domNodes": 65075,
+    "heapMb": 34.6,
+    "scrollTaskMs": 1277.5,
+    "scrollLongestFrame": 296.8,
+    "runs": [
+      {
+        "searchFirstKey": 264,
+        "searchNextKeys": 212,
+        "select": 320,
+        "flag": 304,
+        "threshold": 296,
+        "sort": 992,
+        "idleMsPerSecond": 302.813,
+        "domNodes": 65075,
+        "heapMb": 34.65111541748047,
+        "scrollTaskMs": 1277.5239999999997,
+        "scrollLongestFrame": 315.09999999999854
+      },
+      {
+        "searchFirstKey": 224,
+        "searchNextKeys": 216,
+        "select": 312,
+        "flag": 288,
+        "threshold": 288,
+        "sort": 976,
+        "idleMsPerSecond": 316.1104,
+        "domNodes": 65075,
+        "heapMb": 34.6323356628418,
+        "scrollTaskMs": 1576.644999999999,
+        "scrollLongestFrame": 296.7999999999993
+      },
+      {
+        "searchFirstKey": 256,
+        "searchNextKeys": 228,
+        "select": 312,
+        "flag": 296,
+        "threshold": 280,
+        "sort": 976,
+        "idleMsPerSecond": 309.141,
+        "domNodes": 65075,
+        "heapMb": 34.63446807861328,
+        "scrollTaskMs": 1216.8719999999987,
+        "scrollLongestFrame": 278.7999999999993
+      }
+    ]
+  },
+  "virtual": {
+    "searchFirstKey": 168,
+    "searchNextKeys": 164,
+    "select": 176,
+    "flag": 168,
+    "threshold": 168,
+    "sort": 168,
+    "idleMsPerSecond": 166,
+    "domNodes": 426,
+    "heapMb": 6.5,
+    "scrollTaskMs": 619.7,
+    "scrollLongestFrame": 157.5,
+    "runs": [
+      {
+        "searchFirstKey": 168,
+        "searchNextKeys": 164,
+        "select": 176,
+        "flag": 184,
+        "threshold": 176,
+        "sort": 184,
+        "idleMsPerSecond": 166.00560000000002,
+        "domNodes": 426,
+        "heapMb": 6.484733581542969,
+        "scrollTaskMs": 656.8860000000001,
+        "scrollLongestFrame": 157.60000000000218
+      },
+      {
+        "searchFirstKey": 168,
+        "searchNextKeys": 164,
+        "select": 176,
+        "flag": 160,
+        "threshold": 168,
+        "sort": 168,
+        "idleMsPerSecond": 161.025,
+        "domNodes": 426,
+        "heapMb": 6.484737396240234,
+        "scrollTaskMs": 619.6909999999996,
+        "scrollLongestFrame": 157.5
+      },
+      {
+        "searchFirstKey": 184,
+        "searchNextKeys": 172,
+        "select": 176,
+        "flag": 168,
+        "threshold": 160,
+        "sort": 152,
+        "idleMsPerSecond": 179.23000000000002,
+        "domNodes": 426,
+        "heapMb": 6.484771728515625,
+        "scrollTaskMs": 589.4880000000011,
+        "scrollLongestFrame": 139.40000000000146
+      }
+    ]
+  },
+  "memo": {
+    "searchFirstKey": 40,
+    "searchNextKeys": 32,
+    "select": 80,
+    "flag": 40,
+    "threshold": 120,
+    "sort": 896,
+    "idleMsPerSecond": 23.8,
+    "domNodes": 65075,
+    "heapMb": 19.7,
+    "scrollTaskMs": 618.9,
+    "scrollLongestFrame": 30.2,
+    "runs": [
+      {
+        "searchFirstKey": 40,
+        "searchNextKeys": 28,
+        "select": 80,
+        "flag": 40,
+        "threshold": 120,
+        "sort": 960,
+        "idleMsPerSecond": 23.66060000000001,
+        "domNodes": 65075,
+        "heapMb": 19.664276123046875,
+        "scrollTaskMs": 698.7290000000011,
+        "scrollLongestFrame": 30.200000000000728
+      },
+      {
+        "searchFirstKey": 48,
+        "searchNextKeys": 36,
+        "select": 80,
+        "flag": 40,
+        "threshold": 112,
+        "sort": 864,
+        "idleMsPerSecond": 26.205800000000057,
+        "domNodes": 65075,
+        "heapMb": 19.720008850097656,
+        "scrollTaskMs": 618.8739999999999,
+        "scrollLongestFrame": 30.299999999999272
+      },
+      {
+        "searchFirstKey": 40,
+        "searchNextKeys": 32,
+        "select": 80,
+        "flag": 40,
+        "threshold": 128,
+        "sort": 896,
+        "idleMsPerSecond": 23.803799999999995,
+        "domNodes": 65075,
+        "heapMb": 19.665481567382812,
+        "scrollTaskMs": 599.075,
+        "scrollLongestFrame": 24.299999999999272
+      }
+    ]
+  },
+  "optimized": {
+    "searchFirstKey": 16,
+    "searchNextKeys": 16,
+    "select": 24,
+    "flag": 16,
+    "threshold": 16,
+    "sort": 16,
+    "idleMsPerSecond": 1.5,
+    "domNodes": 426,
+    "heapMb": 3.7,
+    "scrollTaskMs": 292.9,
+    "scrollLongestFrame": 12.3,
+    "runs": [
+      {
+        "searchFirstKey": 16,
+        "searchNextKeys": 16,
+        "select": 24,
+        "flag": 16,
+        "threshold": 16,
+        "sort": 16,
+        "idleMsPerSecond": 1.461800000000002,
+        "domNodes": 426,
+        "heapMb": 3.6567649841308594,
+        "scrollTaskMs": 292.9189999999999,
+        "scrollLongestFrame": 12.300000000001091
+      },
+      {
+        "searchFirstKey": 16,
+        "searchNextKeys": 16,
+        "select": 24,
+        "flag": 16,
+        "threshold": 16,
+        "sort": 16,
+        "idleMsPerSecond": 1.5448000000000017,
+        "domNodes": 426,
+        "heapMb": 3.6567649841308594,
+        "scrollTaskMs": 291.49100000000004,
+        "scrollLongestFrame": 12.300000000001091
+      },
+      {
+        "searchFirstKey": 16,
+        "searchNextKeys": 16,
+        "select": 24,
+        "flag": 16,
+        "threshold": 16,
+        "sort": 16,
+        "idleMsPerSecond": 1.4535999999999993,
+        "domNodes": 426,
+        "heapMb": 3.6567039489746094,
+        "scrollTaskMs": 293.7519999999999,
+        "scrollLongestFrame": 12.5
+      }
+    ]
+  }
+}

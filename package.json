@@ -1,0 +1,13 @@
+{
+  "name": "call-analytics",
+  "private": true,
+  "type": "module",
+  "workspaces": ["initial", "optimized", "measure"],
+  "scripts": {
+    "dev:initial": "npm run dev -w initial",
+    "dev:optimized": "npm run dev -w optimized",
+    "build": "npm run build -w initial && npm run build -w optimized",
+    "test": "npm test -w optimized",
+    "measure": "npm run measure -w measure"
+  }
+}

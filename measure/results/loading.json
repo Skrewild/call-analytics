@@ -1,0 +1,149 @@
+{
+  "initial": {
+    "score": 0,
+    "fcp": 7445,
+    "lcp": 7445,
+    "tbt": null,
+    "speedIndex": 5939,
+    "mainThread": 14431,
+    "transferKb": 451,
+    "failedRuns": 1,
+    "runs": [
+      {
+        "score": 0,
+        "fcp": 7444.61,
+        "lcp": 7444.61,
+        "speedIndex": 5939,
+        "mainThread": 14301.309000000057,
+        "transferKb": 451.3486328125
+      },
+      {
+        "score": 0,
+        "fcp": 7765.478,
+        "lcp": 7765.478,
+        "speedIndex": 6195,
+        "mainThread": 14430.870000000048,
+        "transferKb": 451.3486328125
+      },
+      {
+        "score": 0,
+        "fcp": 6732.025,
+        "lcp": 6732.025,
+        "speedIndex": 5389,
+        "mainThread": 14500.215000000033,
+        "transferKb": 451.3486328125
+      }
+    ]
+  },
+  "virtual": {
+    "score": 0,
+    "fcp": 2498,
+    "lcp": 2498,
+    "tbt": null,
+    "speedIndex": 2148,
+    "mainThread": 13683,
+    "transferKb": 456,
+    "failedRuns": 0,
+    "runs": [
+      {
+        "score": 0,
+        "fcp": 2490.845,
+        "lcp": 2490.845,
+        "speedIndex": 2134,
+        "mainThread": 14038.798000000026,
+        "transferKb": 455.8369140625
+      },
+      {
+        "score": 0,
+        "fcp": 3068.092,
+        "lcp": 3068.092,
+        "speedIndex": 2598,
+        "mainThread": 13544.752000000057,
+        "transferKb": 455.8369140625
+      },
+      {
+        "score": 0,
+        "fcp": 2497.958,
+        "lcp": 2497.958,
+        "speedIndex": 2148,
+        "mainThread": 13683.003000000024,
+        "transferKb": 455.8369140625
+      }
+    ]
+  },
+  "memo": {
+    "score": 0,
+    "fcp": 6935,
+    "lcp": 6935,
+    "tbt": null,
+    "speedIndex": 5575,
+    "mainThread": 8355,
+    "transferKb": 85,
+    "failedRuns": 0,
+    "runs": [
+      {
+        "score": 0,
+        "fcp": 6934.703,
+        "lcp": 6934.703,
+        "speedIndex": 5575,
+        "mainThread": 8355.085000000012,
+        "transferKb": 84.9443359375
+      },
+      {
+        "score": 0,
+        "fcp": 7462.624,
+        "lcp": 7462.624,
+        "speedIndex": 5936,
+        "mainThread": 8828.322000000024,
+        "transferKb": 84.9443359375
+      },
+      {
+        "score": 0,
+        "fcp": 6492.666,
+        "lcp": 6492.666,
+        "speedIndex": 5235,
+        "mainThread": 7958.939000000027,
+        "transferKb": 84.9443359375
+      }
+    ]
+  },
+  "optimized": {
+    "score": 76,
+    "fcp": 2324,
+    "lcp": 2324,
+    "tbt": 0,
+    "speedIndex": 1937,
+    "mainThread": 2304,
+    "transferKb": 91,
+    "failedRuns": 0,
+    "runs": [
+      {
+        "score": 82,
+        "fcp": 1934.352,
+        "lcp": 1934.352,
+        "tbt": 0,
+        "speedIndex": 1626,
+        "mainThread": 1904.3819999999853,
+        "transferKb": 90.640625
+      },
+      {
+        "score": 76,
+        "fcp": 2324.31,
+        "lcp": 2324.31,
+        "tbt": 0,
+        "speedIndex": 1937,
+        "mainThread": 2303.8589999999886,
+        "transferKb": 90.640625
+      },
+      {
+        "score": 76,
+        "fcp": 2387.686,
+        "lcp": 2387.686,
+        "tbt": 0,
+        "speedIndex": 1966,
+        "mainThread": 2362.547999999991,
+        "transferKb": 90.640625
+      }
+    ]
+  }
+}
